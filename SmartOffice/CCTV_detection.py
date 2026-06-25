@@ -5,8 +5,8 @@ import requests
 import os
 
 # Pushover setup
-pushover_user_key = "u4woqxa166nqfehrj7kfz7nrridksw"
-pushover_api_token = "anraeqraynw9h96uhj8qw5ayjrz1yq"
+pushover_user_key = "DEMO_PUSHOVER_USER_KEY"
+pushover_api_token = "DEMO_PUSHOVER_API_TOKEN"
 pushover_url = "https://api.pushover.net/1/messages.json"
 
 # MQTT setup
