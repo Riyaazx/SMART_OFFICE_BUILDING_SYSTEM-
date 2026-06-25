@@ -1,0 +1,5 @@
+Kivy
+paho-mqtt==1.6.1
+opencv-python
+requests
+
